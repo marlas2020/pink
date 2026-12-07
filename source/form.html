@@ -3,6 +3,7 @@
   <head>
     <meta charset="UTF-8">
     <title>Pink: Главная</title>
+    <link rel="stylesheet" href="./css/style.css">
   </head>
   <body class="page__body">
     <header class="page__header page-header">
@@ -13,7 +14,7 @@
         <button class="main-nav__toggle" type="button"><span class="visually-hidden">Открыть меню</span></button>
         <div class="main-nav__wrapper">
           <ul class="main-nav__list site-list">
-            <li class="site-list__item site-list__item--active">
+            <li class="site-list__item">
             <a>
               Главная
             </a>
@@ -23,7 +24,7 @@
                 Фотографии
               </a>
             </li>
-            <li class="site-list__item">
+            <li class="site-list__item site-list__item--active">
               <a href="form.html">
                 Конкурс
               </a>
@@ -139,19 +140,19 @@
             <ul class="field-group__list">
               <li class="field-group__item">
                 <label class="control control--radio">
-                  <input class="control__input" name="target" type="radio" value="iOS" checked>
+                  <input class="control__input" name="app" type="radio" value="iOS" checked>
                   <span class="control__lead">Pink для iOS</span>
                 </label>
               </li>
               <li class="field-group__item">
                 <label class="control control--radio">
-                  <input class="control__input" name="target" type="radio" value="android">
+                  <input class="control__input" name="app" type="radio" value="android">
                   <span class="control__lead">Pink на Android</span>
                 </label>
               </li>
               <li class="field-group__item">
                 <label class="control control--radio">
-                  <input class="control__input" name="target" type="radio" value="windows">
+                  <input class="control__input" name="app" type="radio" value="windows">
                   <span class="control__lead">Windows Phone</span>
                 </label>
               </li>
