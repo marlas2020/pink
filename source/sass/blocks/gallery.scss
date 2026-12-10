@@ -1,0 +1,40 @@
+.gallery__heading {
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 30px;
+  text-align: center;
+  color: $color-oceanic-blue;
+}
+
+.card__author {
+  font-weight: 700;
+  font-size: 14px;
+  line-height: 24px;
+  font-style: normal;
+  text-align: center;
+  color: $color-oceanic-blue;
+}
+
+.card__date {
+  font-weight: 300;
+  font-size: 12px;
+  line-height: 24px;
+  text-transform: uppercase;
+  color: $color-oceanic-blue;
+}
+
+.card__text {
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 24px;
+  color: $color-oceanic-blue;
+}
+
+.card__like-count {
+  font-weight: 400;
+  font-size: 12px;
+  line-height: 24px;
+  text-align: right;
+  text-transform: uppercase;
+  color: $color-bright-purplish-red;
+}

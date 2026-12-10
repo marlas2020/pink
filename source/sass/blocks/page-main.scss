@@ -1,0 +1,21 @@
+.page-main {
+  font-family: $font-body;
+}
+
+.page-main__wrapper {
+  width: 320px;
+  height: 462px;
+  background-color: $color-oceanic-blue;
+  background-image: url("../img/background/back-mobile.jpg");
+  background-repeat: no-repeat;
+}
+
+.page-main__heading {
+  font-weight: 300;
+  font-size: 24px;
+  padding-top: 102px;
+  line-height: 33px;
+  text-align: center;
+  color: $color-white;
+  text-align: center;
+}

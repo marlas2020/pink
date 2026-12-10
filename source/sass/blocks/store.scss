@@ -1,0 +1,24 @@
+.store {
+  color: $color-white;
+  background-color: $color-gray-blue;
+  background-image: url("../img/background/back-mobile.jpg");
+  background-repeat: no-repeat;
+  height: 733px;
+}
+
+.store__slogan {
+  font-weight: 300;
+  font-size: 24px;
+  line-height: 120%;
+}
+
+.store__toggle {
+  border: 3px solid $color-white;
+  background-color: $color-oceanic-blue;
+  color: $color-white;
+}
+
+.store__list {
+  background-image: none;
+  padding-top: 396px;
+}

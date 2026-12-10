@@ -8,48 +8,39 @@
 
   <body class="page__body">
     <header class="page__header page-header">
-      <a class="page-header__logo">
-        <img src="img/logotype-mobile.svg" width="74" height="23" alt="Логотип сайта Pink">
-      </a>
-      <nav class="main-nav">
-        <button class="main-nav__toggle" type="button"><span class="visually-hidden">Открыть меню</span></button>
-        <div class="main-nav__wrapper">
-          <ul class="main-nav__list site-list">
-            <li class="site-list__item">
-              <a href="index.html">
-                Главная
-              </a>
+      <nav class="page-header__nav">
+        <a class="page-header__logo">
+          <img src="img/logotype-mobile.svg" width="74" height="23" alt="Логотип сайта Pink">
+        </a>
+        <button class="page-header__toggle" type="button"><span class="visually-hidden">Открыть меню</span></button>
+        <div class="page-header__wrapper">
+          <ul class="page-header__menu site-menu">
+            <li class="site-menu__item site-menu__item--active">
+            <a href="index.html" class="site-menu__link">Главная</a>
             </li>
-            <li class="site-list__item site-list__item--active">
-              <a>
-                Фотографии
-              </a>
+            <li class="site-menu__item">
+              <a class="site-menu__link">Фотографии</a>
             </li>
-            <li class="site-list__item">
-              <a href="form.html">
-                Конкурс
-              </a>
+            <li class="site-menu__item">
+              <a href="form.html" class="site-menu__link">Конкурс</a>
             </li>
-            <li class="site-list__item">
-              <a href="#">
-                HTML Academy
-              </a>
+            <li class="site-menu__item">
+              <a href="#" class="site-menu__link">HTML Academy</a>
             </li>
           </ul>
         </div>
       </nav>
-      <div class="page-header__title-wrapper content-wrapper">
-        <h1 class="page-header__title">Фотографии<br>пользователей</h1>
-      </div>
     </header>
 
     <main class="page__main page-main">
-      <h1 class="page-main__heading">Фотографии пользователей</h1>
+      <div class="page-main__wrapper">
+        <h1 class="page-main__heading">Фотографии<br>пользователей</h1>
+      </div>
 
-      <section class="page-main__gallery gallery-list ">
+      <section class="page-main__gallery gallery ">
         <h2 class="visually-hidden">Галерея фотографий пользоватлей приложения</h2>
-        <p class="gallery-list__text">Взгляните на фотографии, которые выкладывают пользователи! Видите, как не хватает ваших?</p>
-        <article class="gallery-list__item card">
+        <p class="gallery__heading">Взгляните на фотографии, которые выкладывают пользователи! Видите, как не хватает ваших?</p>
+        <article class="gallery__item card">
           <a class="card__link" href="#">
             <img class="card__img" src="./img/gallery/panorama.jpg" width="320" height="127" alt="" aria-hidden="true">
           </a>
@@ -61,7 +52,7 @@
             <span class="card__like-count">Нравится: 215</span>
           </div>
         </article>
-        <article class="gallery-list__item card">
+        <article class="gallery__item card">
           <a class="card__link" href="#">
             <img class="card__img" src="./img/gallery/photo-1.jpg" width="280" height="180" alt="" aria-hidden="true">
           </a>
@@ -73,7 +64,7 @@
             <span class="card__like-count">Нравится: 356</span>
           </div>
         </article>
-        <article class="gallery-list__item card">
+        <article class="gallery__item card">
           <a class="card__link" href="#">
             <img class="card__img" src="./img/gallery/photo-2.jpg" width="280" height="180" alt="" aria-hidden="true">
           </a>
@@ -85,7 +76,7 @@
             <span class="card__like-count">Нравится: 666</span>
           </div>
         </article>
-        <article class="gallery-list__item card">
+        <article class="gallery__item card">
           <a class="card__link" href="#">
             <img class="card__img" src="./img/gallery/photo-3.jpg" width="280" height="180" alt="" aria-hidden="true">
           </a>
@@ -97,7 +88,7 @@
             <span class="card__like-count">Нравится: 215</span>
           </div>
         </article>
-        <article class="gallery-list__item card">
+        <article class="gallery__item card">
           <a class="card__link" href="#">
             <img class="card__img" src="./img/gallery/photo-4.jpg" width="280" height="180" alt="" aria-hidden="true">
           </a>
@@ -109,7 +100,7 @@
             <span class="card__like-count">Нравится: 4</span>
           </div>
         </article>
-        <article class="gallery-list__item card">
+        <article class="gallery__item card">
           <a class="card__link" href="#">
             <img class="card__img" src="./img/gallery/photo-5.jpg" width="280" height="180" alt="" aria-hidden="true">
           </a>
@@ -121,7 +112,7 @@
             <span class="card__like-count">Нравится: 150</span>
           </div>
         </article>
-        <article class="gallery-list__item card">
+        <article class="gallery__item card">
           <a class="card__link" href="#">
             <img class="card__img" src="./img/gallery/photo-6.jpg" width="280" height="180" alt="" aria-hidden="true">
           </a>
@@ -134,9 +125,6 @@
           </div>
         </article>
       </section>
-
-
-
 
       <section class="photo-editor">
         <header class="photo-editor__header">

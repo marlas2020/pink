@@ -1,0 +1,30 @@
+.effect__image-text{
+  font-weight: 700;
+  font-size: 96px;
+  line-height: 163px;
+  text-align: center;
+  color: $color-bright-purplish-red;
+}
+
+.effect__title {
+  font-weight: 700;
+  font-size: 30px;
+  line-height: 36px;
+  color: $color-black;
+}
+
+.effect__text {
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 24px;
+  color: $color-oceanic-blue;
+}
+
+.effect__link {
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 24px;
+  color: $color-bright-purplish-red;
+  text-decoration: underline;
+  text-decoration-thickness: 0.5px;
+}

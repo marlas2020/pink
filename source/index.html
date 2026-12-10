@@ -7,32 +7,24 @@
   </head>
   <body class="page__body">
     <header class="page__header page-header">
-      <a class="page-header__logo">
-        <img src="img/logotype-mobile.svg" width="74" height="23" alt="Логотип сайта Pink">
-      </a>
-      <nav class="main-nav">
-        <button class="main-nav__toggle" type="button"><span class="visually-hidden">Открыть меню</span></button>
-        <div class="main-nav__wrapper">
-          <ul class="main-nav__list site-list">
-            <li class="site-list__item site-list__item--active">
-            <a>
-              Главная
-            </a>
+      <nav class="page-header__nav">
+        <a class="page-header__logo">
+          <img src="img/logotype-mobile.svg" width="74" height="23" alt="Логотип сайта Pink">
+        </a>
+        <button class="page-header__toggle" type="button"><span class="visually-hidden">Открыть меню</span></button>
+        <div class="page-header__wrapper">
+          <ul class="page-header__menu site-menu">
+            <li class="site-menu__item site-menu__item--active">
+            <a class="site-menu__link">Главная</a>
             </li>
-            <li class="site-list__item">
-              <a href="photo.html">
-                Фотографии
-              </a>
+            <li class="site-menu__item">
+              <a href="photo.html" class="site-menu__link">Фотографии</a>
             </li>
-            <li class="site-list__item">
-              <a href="form.html">
-                Конкурс
-              </a>
+            <li class="site-menu__item">
+              <a href="form.html" class="site-menu__link">Конкурс</a>
             </li>
-            <li class="site-list__item">
-              <a href="#">
-                HTML Academy
-              </a>
+            <li class="site-menu__item">
+              <a href="#" class="site-menu__link">HTML Academy</a>
             </li>
           </ul>
         </div>
@@ -46,7 +38,7 @@
           <header class="store__header">
             <h2 class="visually-hidden">Где скачать приложение Pink</h2>
             <p class="store__slogan">Взгляните на жизнь иначе!</p>
-            <button class="store__toggle" type="button">Скачать приложение</button>
+            <button class="store__toggle button" type="button">Скачать приложение</button>
             <ul class="store__list">
               <li class="store__item">
                 <a class="store__link" href="https://www.apple.com/ru/ios/app-store/" aria-label="iOS">
@@ -71,7 +63,7 @@
 
       <section class="advantages">
         <h2 class="visually-hidden">Преимущества</h2>
-         <div class="advantages__titles">
+        <div class="advantages__titles">
           <p>Устали от серости мегаполиса?</p>
           <p>Нам есть, что вам<br>предложить!</p>
         </div>
@@ -250,7 +242,7 @@
 
       <section class="contacts">
         <h2 class="visually-hidden">Контакты</h2>
-        <p class="contacts__title">Остались вопросы? Свяжитесь с нами!</p>
+        <p class="contacts__title">Остались вопросы?<br>Свяжитесь с нами!</p>
         <div class="contacts__wrapper">
           <dl class="contacts__list">
             <div class="contacts__item contacts__item--phone">

@@ -1,0 +1,27 @@
+.tariff__header {
+  color: $color-white;
+  background-color: $color-oceanic-blue;
+}
+
+.tariff__type {
+  font-weight: 700;
+  font-size: 16px;
+  line-height: 30px;
+  text-align: center;
+  text-transform: uppercase;
+}
+
+.tariff__price {
+  font-weight: 300;
+  font-size: 18px;
+  line-height: 30px;
+  text-align: center;
+  text-transform: uppercase;
+}
+
+.tariff__cell {
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 30px;
+  color: $color-oceanic-blue;
+}

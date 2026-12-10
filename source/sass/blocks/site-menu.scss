@@ -1,0 +1,13 @@
+.site-menu {
+  font-family: $font-body;
+  font-weight: 700;
+  font-size: 18px;
+  line-height: 32px;
+  text-transform: uppercase;
+  list-style: none;
+}
+
+.site-menu__link {
+  color: $color-white;
+  text-decoration: none;
+}

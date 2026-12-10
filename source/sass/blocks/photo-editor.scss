@@ -1,0 +1,20 @@
+.photo-editor__title {
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 30px;
+  text-align: center;
+  color: $color-oceanic-blue;
+}
+
+.button--red {
+  border: 3px solid $color-bright-purplish-red;
+  background-color: $color-smoky-white;
+  color: $color-bright-purplish-red;
+}
+
+.button--gray {
+  border: 3px solid $color-oceanic-blue;
+  background-color: $color-smoky-white;
+  color: $color-oceanic-blue;
+  opacity: 0.1;
+}

@@ -1,0 +1,77 @@
+.form__heading {
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 30px;
+  text-align: center;
+  color: $color-oceanic-blue;
+}
+
+.field__lead {
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 30px;
+  text-align: center;
+  text-transform: uppercase;
+  color: $color-bright-purplish-red;
+}
+
+.field__input {
+  width: 276px;
+height: 59px;
+border: 2px solid $color-platinum;
+border-radius: 1px;
+}
+
+.field__input::placeholder {
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 30px;
+  color: $color-oceanic-blue;
+}
+
+.field-group__heading {
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 18px;
+  text-align: center;
+  text-transform: uppercase;
+  color: $color-bright-purplish-red;
+}
+
+.field-group__list {
+  list-style: none;
+}
+
+.control__lead {
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 30px;
+  color: $color-oceanic-blue;
+}
+
+.form__button {
+  width: 276px;
+  height: 59px;
+  background: $color-nephrite;
+  border: 2px solid $color-nephrite;
+  border-radius: 1px;
+  font-weight: 700;
+  font-size: 18px;
+  line-height: 30px;
+  text-transform: uppercase;
+  color: $color-white;
+}
+
+.form__mandatory {
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 30px;
+  text-transform: uppercase;
+  color: $color-oceanic-blue;
+}
+
+.form__color {
+  color: $color-bright-purplish-red;
+}
+
+
